@@ -1,6 +1,6 @@
 Since 8.0.0 Drupal is following the rules for semantic versions.
 They are doing a very well job so far but some releases are not flawless.
-PHPSemVer likes to tell the world so everyone is prepared
+[PHPSemVer](https://github.com/sourcerer-mike/phpsemver/) likes to tell the world so everyone is prepared
 and Drupal has the chance to react if there are any issues.
 
 High five! :hand:
@@ -8,7 +8,7 @@ High five! :hand:
 ## Patch 8.0.2
 
 Drupal 8.0.2 has been compared with 8.0.1
-using PHPSemVer 3.2.0 and the built-in Drupal rule set.
+using [PHPSemVer 3.2.0](https://github.com/sourcerer-mike/phpsemver/) and the built-in Drupal rule set.
 A total of 5424 files were parsed and compared
 containing 86 changes.
 About 1 of them (~1%) might be breaking features which should lead to a new major version:
@@ -34,7 +34,7 @@ minor | Drupal\simpletest\TestServiceProvider::alter() added
 minor | Drupal\views\Plugin\Block\ViewsExposedFilterBlock::getCacheContexts() added
 minor | Drupal\views\Plugin\views\filter\BooleanOperator::_queryOperatorBoolean() added
 
-Those are not double-checked and just parsed by PHPSemVer.
+Those are not double-checked and just parsed by [PHPSemVer](https://github.com/sourcerer-mike/phpsemver/).
 Ask a human being or dev of Drupal to be absolutely clear about the changes
 or read more in their announcements:
 https://www.drupal.org/drupal-8.0.2
