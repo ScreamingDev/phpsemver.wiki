@@ -1,7 +1,7 @@
 Since 8.0.0 Drupal is following the rules for semantic versions.
 They are doing a very well job so far but some releases are not flawless.
 PHPSemVer likes to tell the world so everyone is prepared
-and Drupal has the chance to react on the issues.
+and Drupal has the chance to react if there are any issues.
 
 High five! :hand:
 
@@ -13,29 +13,26 @@ A total of 5424 files were parsed and compared
 containing 86 changes.
 About 1 of them (~1%) might be breaking features which should lead to a new major version:
 
-+-------+--------------------------------------------------------------------------------------------------------------+
-| Level | Message                                                                                                      |
-+-------+--------------------------------------------------------------------------------------------------------------+
-| major | Drupal\datetime\Plugin\views\sort\Date::query() removed                                                      |
-| major | Drupal\simpletest\BrowserTestBase::runTest() removed                                                         |
-+-------+--------------------------------------------------------------------------------------------------------------+
+Level | Message
+------|--------------------------------------------------------------------------------------------------------------
+major | Drupal\datetime\Plugin\views\sort\Date::query() removed
+major | Drupal\simpletest\BrowserTestBase::runTest() removed
 
 Removing a test is okay and doesn't count.
-There are XX more changes (/86%) which could be new features:
+There are 10 more changes (~12%) which could be new features:
 
-+-------+--------------------------------------------------------------------------------------------------------------+
-| Level | Message                                                                                                      |
-+-------+--------------------------------------------------------------------------------------------------------------+
-| minor | Drupal\Core\Cache\Apcu4Backend added                                                                         |
-| minor | Drupal\Core\Cache\ApcuBackend::getIterator() added                                                           |
-| minor | Drupal\locale\LocaleConfigManager::_getConfigManager() added                                                 |
-| minor | Drupal\locale\LocaleConfigManager::_setConfigManager() added                                                 |
-| minor | Drupal\migrate\Plugin\migrate\process\MenuLinkParent added                                                   |
-| minor | Drupal\simpletest\BrowserTestBase::__sleep() added                                                           |
-| minor | Drupal\simpletest\RouteProvider added                                                                        |
-| minor | Drupal\simpletest\TestServiceProvider::alter() added                                                         |
-| minor | Drupal\views\Plugin\Block\ViewsExposedFilterBlock::getCacheContexts() added                                  |
-| minor | Drupal\views\Plugin\views\filter\BooleanOperator::_queryOperatorBoolean() added                              |
-+-------+--------------------------------------------------------------------------------------------------------------+
+Level | Message
+------|--------------------------------------------------------------------------------------------------------------
+minor | Drupal\Core\Cache\Apcu4Backend added
+minor | Drupal\Core\Cache\ApcuBackend::getIterator() added
+minor | Drupal\locale\LocaleConfigManager::_getConfigManager() added
+minor | Drupal\locale\LocaleConfigManager::_setConfigManager() added
+minor | Drupal\migrate\Plugin\migrate\process\MenuLinkParent added
+minor | Drupal\simpletest\BrowserTestBase::__sleep() added
+minor | Drupal\simpletest\RouteProvider added
+minor | Drupal\simpletest\TestServiceProvider::alter() added
+minor | Drupal\views\Plugin\Block\ViewsExposedFilterBlock::getCacheContexts() added
+minor | Drupal\views\Plugin\views\filter\BooleanOperator::_queryOperatorBoolean() added
 
 Those are not double-checked and just parsed by PHPSemVer.
+Ask a human being or dev of Drupal to be absolutely clear about the changes.
