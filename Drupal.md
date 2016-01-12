@@ -36,3 +36,5 @@ minor | Drupal\views\Plugin\views\filter\BooleanOperator::_queryOperatorBoolean(
 
 Those are not double-checked and just parsed by PHPSemVer.
 Ask a human being or dev of Drupal to be absolutely clear about the changes.
+
+More than 74 changes (87%) seems like a patch. Nice work!
