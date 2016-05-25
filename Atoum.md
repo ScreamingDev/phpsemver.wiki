@@ -1,9 +1,45 @@
 The modern, simple and intuitive unit testing framework [Atoum](http://atoum.org/)
 is following the rules for semantic versions.
-They are doing a very well job and their recent release is flawless.
+They are doing a very well job and two of three tested releases were flawless.
 [PHPSemVer](https://github.com/sourcerer-mike/phpsemver/) tested it and likes to tell the world.
 
-High five! :hand:
+## 2.7.0
+
+Atoum 2.6.1 has been compared with 2.7.0
+using [PHPSemVer 3.2.0](https://github.com/sourcerer-mike/phpsemver/) and the built-in Atoum rule set.
+A total of 594 files were parsed and compared
+containing 13 changes.
+None of them seemed like a breaking change which is a great work!
+
+These are the first five changes that `phpsemver compare -R Atoum 2.6.1 2.7.0` shows:
+
+Level | Message                                                          
+------|------------------------------------------------------------------
+patch | mageekguy\atoum\runner::removeReports() body changed             
+patch | mageekguy\atoum\runner::setReport() body changed                 
+patch | mageekguy\atoum\test::setAssertionManager() body changed         
+patch | mageekguy\atoum\asserters\exception::check() body changed        
+patch | mageekguy\atoum\asserters\exception::isInstanceOf() body changed 
+
+
+## 2.6.0 (failed)
+
+Atoum 2.5.2 has been compared with 2.6.0
+using [PHPSemVer 3.2.0](https://github.com/sourcerer-mike/phpsemver/) and the built-in Atoum rule set.
+A total of ~600 files were parsed and compared
+containing ~25 changes.
+Unfortunately one of them seems like a breaking change - that is sad.
+
+These are the first five changes that `phpsemver compare -R Atoum 2.6.1 2.7.0` shows:
+
+Level | Message                                                             
+------|---------------------------------------------------------------------
+major | mageekguy\atoum\scripts\runner::runAgain() removed                  
+minor | mageekguy\atoum\script\arguments\parser::getClosestArgument() added 
+minor | mageekguy\atoum\scripts\runner::getLooper() added                   
+minor | mageekguy\atoum\scripts\runner::setLooper() added                   
+minor | mageekguy\atoum\scripts\git\pusher::getForceMode() added            
+
 
 ## 2.5.0
 
@@ -11,7 +47,7 @@ Atoum 2.5.0 has been compared with 2.4.1
 using [PHPSemVer 3.2.0](https://github.com/sourcerer-mike/phpsemver/) and the built-in Atoum rule set.
 A total of 349 files were parsed and compared
 containing 61 changes.
-None of them seemed like a breaking change which is a great work!
+None of them seemed like a breaking change.
 
 Here are the first five results of the report:
 
